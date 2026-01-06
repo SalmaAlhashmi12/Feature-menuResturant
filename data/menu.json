@@ -1,0 +1,266 @@
+{
+  "restaurant": {
+    "name": "Menu Muse",
+    "tagline": "Artisan dining experience",
+    "address": "123 Culinary Street, Foodie District, FC 12345",
+    "phone": "(555) 123-4567",
+    "hours": "Mon-Thu: 5:00 PM - 10:00 PM, Fri-Sat: 5:00 PM - 11:00 PM, Sun: 4:00 PM - 9:00 PM",
+    "social": {
+      "website": "https://menumuse.com",
+      "instagram": "@menumuse",
+      "facebook": "MenuMuseRestaurant"
+    }
+  },
+  "categories": [
+    {
+      "id": "appetizers",
+      "title": "Appetizers",
+      "description": "Start your culinary journey",
+      "items": [
+        {
+          "id": "truffle-arancini",
+          "name": "Truffle Arancini",
+          "description": "Crispy risotto balls filled with wild mushrooms and truffle oil, served with roasted garlic aioli",
+          "price": 16,
+          "tags": ["V"],
+          "spice": 0,
+          "allergens": ["gluten", "dairy"],
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "burrata-toast",
+          "name": "Burrata Toast",
+          "description": "Grilled sourdough topped with creamy burrata, heirloom tomatoes, basil oil, and aged balsamic",
+          "price": 18,
+          "tags": ["V"],
+          "spice": 0,
+          "allergens": ["gluten", "dairy"],
+          "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "spiced-cauliflower",
+          "name": "Spiced Cauliflower",
+          "description": "Roasted cauliflower with harissa, tahini drizzle, pomegranate seeds, and fresh herbs",
+          "price": 14,
+          "tags": ["VG", "GF"],
+          "spice": 2,
+          "allergens": ["sesame"],
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "oysters",
+          "name": "Fresh Oysters",
+          "description": "Half dozen fresh oysters with classic mignonette and cocktail sauce",
+          "price": {
+            "half_dozen": 24,
+            "dozen": 42
+          },
+          "tags": ["GF"],
+          "spice": 0,
+          "allergens": ["shellfish"],
+          "image": "https://images.unsplash.com/photo-1606756790138-261d2b21cd75?w=400&h=200&fit=crop&crop=center"
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "title": "Salads & Soups",
+      "description": "Fresh and nourishing",
+      "items": [
+        {
+          "id": "kale-caesar",
+          "name": "Kale Caesar",
+          "description": "Massaged kale, house-made croutons, aged parmesan, and our signature caesar dressing",
+          "price": 16,
+          "tags": ["V"],
+          "spice": 0,
+          "allergens": ["gluten", "dairy", "eggs"],
+          "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "quinoa-bowl",
+          "name": "Mediterranean Quinoa Bowl",
+          "description": "Tri-color quinoa, roasted vegetables, chickpeas, feta, olives, and lemon-herb vinaigrette",
+          "price": 18,
+          "tags": ["V", "GF"],
+          "spice": 0,
+          "allergens": ["dairy"],
+          "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "butternut-soup",
+          "name": "Butternut Squash Soup",
+          "description": "Roasted butternut squash with coconut milk, ginger, and toasted pumpkin seeds",
+          "price": 12,
+          "tags": ["VG", "GF"],
+          "spice": 1,
+          "allergens": [],
+          "image": "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=400&h=200&fit=crop&crop=center"
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "title": "Main Courses",
+      "description": "Signature dishes crafted with care",
+      "items": [
+        {
+          "id": "duck-confit",
+          "name": "Duck Confit",
+          "description": "Slow-cooked duck leg with cherry gastrique, roasted fingerling potatoes, and seasonal vegetables",
+          "price": 32,
+          "tags": ["GF"],
+          "spice": 0,
+          "allergens": [],
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "salmon-teriyaki",
+          "name": "Miso Glazed Salmon",
+          "description": "Atlantic salmon with miso glaze, forbidden black rice, and stir-fried bok choy",
+          "price": 28,
+          "tags": ["GF"],
+          "spice": 1,
+          "allergens": ["fish", "soy"],
+          "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "mushroom-risotto",
+          "name": "Wild Mushroom Risotto",
+          "description": "Creamy arborio rice with seasonal wild mushrooms, truffle oil, and aged parmesan",
+          "price": 24,
+          "tags": ["V", "GF"],
+          "spice": 0,
+          "allergens": ["dairy"],
+          "image": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "ribeye-steak",
+          "name": "Dry-Aged Ribeye",
+          "description": "28-day dry-aged ribeye with herb butter, roasted bone marrow, and crispy potatoes",
+          "price": {
+            "12oz": 48,
+            "16oz": 58
+          },
+          "tags": ["GF"],
+          "spice": 0,
+          "allergens": ["dairy"],
+          "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "eggplant-moussaka",
+          "name": "Eggplant Moussaka",
+          "description": "Layers of roasted eggplant, lentil ragù, and cashew béchamel, baked to golden perfection",
+          "price": 22,
+          "tags": ["VG"],
+          "spice": 1,
+          "allergens": ["nuts"],
+          "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "spicy-ramen",
+          "name": "Spicy Miso Ramen",
+          "description": "Rich miso broth with house-made noodles, soft-boiled egg, pork belly, and chili oil",
+          "price": 19,
+          "tags": [],
+          "spice": 3,
+          "allergens": ["gluten", "eggs", "soy"],
+          "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400&h=200&fit=crop&crop=center"
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "description": "Sweet endings to remember",
+      "items": [
+        {
+          "id": "chocolate-tart",
+          "name": "Dark Chocolate Tart",
+          "description": "Rich dark chocolate ganache in a hazelnut crust, served with vanilla bean ice cream",
+          "price": 14,
+          "tags": ["V"],
+          "spice": 0,
+          "allergens": ["gluten", "dairy", "eggs", "nuts"],
+          "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "lemon-panna-cotta",
+          "name": "Lemon Panna Cotta",
+          "description": "Silky lemon panna cotta with berry compote and shortbread crumble",
+          "price": 12,
+          "tags": ["V", "GF"],
+          "spice": 0,
+          "allergens": ["dairy", "eggs"],
+          "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "vegan-cheesecake",
+          "name": "Vegan Cheesecake",
+          "description": "Cashew-based cheesecake with graham crust and seasonal fruit topping",
+          "price": 13,
+          "tags": ["VG"],
+          "spice": 0,
+          "allergens": ["nuts", "gluten"],
+          "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=400&h=200&fit=crop&crop=center"
+        }
+      ]
+    },
+    {
+      "id": "beverages",
+      "title": "Beverages",
+      "description": "Curated drinks to complement your meal",
+      "items": [
+        {
+          "id": "craft-cocktails",
+          "name": "Craft Cocktails",
+          "description": "House-crafted cocktails featuring premium spirits and fresh ingredients",
+          "price": {
+            "classic": 14,
+            "premium": 18,
+            "signature": 16
+          },
+          "tags": [],
+          "spice": 0,
+          "allergens": [],
+          "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "wine-selection",
+          "name": "Wine Selection",
+          "description": "Curated wines from around the world, available by glass or bottle",
+          "price": {
+            "glass": 12,
+            "bottle": 45
+          },
+          "tags": [],
+          "spice": 0,
+          "allergens": [],
+          "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "artisan-coffee",
+          "name": "Artisan Coffee",
+          "description": "Single-origin coffee beans, expertly roasted and brewed to perfection",
+          "price": 5,
+          "tags": ["VG"],
+          "spice": 0,
+          "allergens": [],
+          "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=200&fit=crop&crop=center"
+        },
+        {
+          "id": "herbal-teas",
+          "name": "Herbal Tea Selection",
+          "description": "Organic herbal teas including chamomile, peppermint, and seasonal blends",
+          "price": 4,
+          "tags": ["VG", "GF"],
+          "spice": 0,
+          "allergens": [],
+          "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400&h=200&fit=crop&crop=center"
+        }
+      ]
+    }
+  ]
+}

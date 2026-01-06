@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Menu Muse - Artisan Dining Experience | Premium Restaurant Menu</title>
+    <meta name="title" content="Menu Muse - Artisan Dining Experience | Premium Restaurant Menu">
+    <meta name="description" content="Discover Menu Muse's artisan dining experience. Browse our premium restaurant menu with easy search, dietary filters, and detailed item information. Located at 123 Culinary Street, Foodie District.">
+    <meta name="keywords" content="restaurant menu, artisan dining, premium food, dietary filters, Menu Muse, fine dining, culinary experience">
+    <meta name="author" content="Menu Muse Restaurant">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://menumuse.com/">
+    <meta property="og:title" content="Menu Muse - Artisan Dining Experience | Premium Restaurant Menu">
+    <meta property="og:description" content="Discover Menu Muse's artisan dining experience. Browse our premium restaurant menu with easy search, dietary filters, and detailed item information.">
+    <meta property="og:image" content="https://menumuse.com/images/og-image.jpg">
+    <meta property="og:site_name" content="Menu Muse">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://menumuse.com/">
+    <meta property="twitter:title" content="Menu Muse - Artisan Dining Experience | Premium Restaurant Menu">
+    <meta property="twitter:description" content="Discover Menu Muse's artisan dining experience. Browse our premium restaurant menu with easy search, dietary filters, and detailed item information.">
+    <meta property="twitter:image" content="https://menumuse.com/images/twitter-image.jpg">
+    
+    <!-- Additional Meta Tags -->
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="msapplication-TileColor" content="#2c3e50">
+    <link rel="canonical" href="https://menumuse.com/">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Menu Muse",
+      "description": "Artisan dining experience",
+      "url": "https://menumuse.com",
+      "telephone": "(555) 123-4567",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Culinary Street",
+        "addressLocality": "Foodie District",
+        "postalCode": "12345",
+        "addressCountry": "US"
+      },
+      "openingHours": [
+        "Mo-Th 17:00-22:00",
+        "Fr-Sa 17:00-23:00",
+        "Su 16:00-21:00"
+      ],
+      "servesCuisine": "Contemporary American",
+      "priceRange": "$$$$",
+      "sameAs": [
+        "https://www.instagram.com/menumuse",
+        "https://www.facebook.com/MenuMuseRestaurant"
+      ],
+      "hasMenu": {
+        "@type": "Menu",
+        "name": "Menu Muse Menu",
+        "description": "Premium artisan dining menu featuring appetizers, salads, main courses, desserts, and beverages",
+        "hasMenuSection": [
+          {
+            "@type": "MenuSection",
+            "name": "Appetizers",
+            "description": "Start your culinary journey"
+          },
+          {
+            "@type": "MenuSection",
+            "name": "Salads & Soups",
+            "description": "Fresh and nourishing"
+          },
+          {
+            "@type": "MenuSection",
+            "name": "Main Courses",
+            "description": "Signature dishes crafted with care"
+          },
+          {
+            "@type": "MenuSection",
+            "name": "Desserts",
+            "description": "Sweet endings to remember"
+          },
+          {
+            "@type": "MenuSection",
+            "name": "Beverages",
+            "description": "Curated drinks to complement your meal"
+          }
+        ]
+      }
+    }
+    </script>
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip to main content link for accessibility -->
+    <a href="#main" class="skip-link">Skip to main content</a>
+    
+    <header class="header" role="banner">
+        <div class="container">
+            <h1 class="restaurant-name" id="restaurant-name">Menu Muse</h1>
+            <p class="restaurant-tagline" id="restaurant-tagline">Artisan dining experience</p>
+        </div>
+    </header>
+
+    <nav class="category-nav" id="category-nav" role="navigation" aria-label="Menu categories navigation">
+        <div class="category-nav-container" role="tablist" aria-label="Menu category tabs">
+            <!-- Categories will be populated by JavaScript -->
+        </div>
+    </nav>
+
+    <main class="main" id="main" role="main">
+        <div class="container">
+            <section class="search-filter-section" aria-label="Search and filter options">
+                <h2 class="visually-hidden">Search and Filter Menu Items</h2>
+                
+                <div class="search-container">
+                    <label for="search-input" class="visually-hidden">Search menu items</label>
+                    <input 
+                        type="search" 
+                        id="search-input" 
+                        class="search-input" 
+                        placeholder="Search menu items..."
+                        aria-label="Search menu items by name or description"
+                        aria-describedby="search-help"
+                        autocomplete="off"
+                        spellcheck="false"
+                    >
+                    <div id="search-help" class="visually-hidden">
+                        Type to search through menu items by name or description. Results will update as you type.
+                    </div>
+                </div>
+                
+                <div class="filter-container" id="filter-container" role="group" aria-labelledby="filter-heading">
+                    <h3 id="filter-heading" class="visually-hidden">Dietary Filter Options</h3>
+                    <button class="filter-btn" data-filter="vegan" aria-pressed="false" aria-describedby="vegan-desc">
+                        <span class="filter-icon" aria-hidden="true">🌱</span>
+                        Vegan
+                    </button>
+                    <div id="vegan-desc" class="visually-hidden">Filter to show only vegan menu items</div>
+                    
+                    <button class="filter-btn" data-filter="vegetarian" aria-pressed="false" aria-describedby="vegetarian-desc">
+                        <span class="filter-icon" aria-hidden="true">🥬</span>
+                        Vegetarian
+                    </button>
+                    <div id="vegetarian-desc" class="visually-hidden">Filter to show only vegetarian menu items</div>
+                    
+                    <button class="filter-btn" data-filter="gluten-free" aria-pressed="false" aria-describedby="gluten-free-desc">
+                        <span class="filter-icon" aria-hidden="true">🌾</span>
+                        Gluten-Free
+                    </button>
+                    <div id="gluten-free-desc" class="visually-hidden">Filter to show only gluten-free menu items</div>
+                    
+                    <button class="filter-btn" data-filter="spicy" aria-pressed="false" aria-describedby="spicy-desc">
+                        <span class="filter-icon" aria-hidden="true">🌶️</span>
+                        Spicy
+                    </button>
+                    <div id="spicy-desc" class="visually-hidden">Filter to show only spicy menu items</div>
+                    
+                    <button class="clear-filters-btn" id="clear-filters" style="display: none;" aria-describedby="clear-filters-desc">
+                        Clear Filters
+                    </button>
+                    <div id="clear-filters-desc" class="visually-hidden">Remove all active dietary filters</div>
+                </div>
+            </section>
+
+            <div class="menu-content" id="menu-content" role="region" aria-label="Menu items" aria-live="polite">
+                <div class="loading-state" id="loading-state" aria-label="Loading menu content">
+                    <p>Loading delicious menu items...</p>
+                </div>
+                <!-- Menu categories and items will be populated by JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <section class="restaurant-info" id="restaurant-info" aria-labelledby="contact-heading">
+                <h2 id="contact-heading" class="visually-hidden">Restaurant Contact Information</h2>
+                <!-- Restaurant contact info will be populated by JavaScript -->
+            </section>
+        </div>
+    </footer>
+
+    <!-- Item Modal -->
+    <div class="modal-overlay" id="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-description">
+        <div class="modal" tabindex="-1">
+            <button class="modal-close" id="modal-close" aria-label="Close item details modal" type="button">&times;</button>
+            <div class="modal-content" id="modal-content">
+                <h2 id="modal-title" class="modal-title"></h2>
+                <div id="modal-description" class="modal-description"></div>
+                <!-- Modal content will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
