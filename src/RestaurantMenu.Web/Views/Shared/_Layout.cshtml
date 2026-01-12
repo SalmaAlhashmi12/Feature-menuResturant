@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>@ViewData["Title"] - Artisan Dining Experience | Premium Restaurant Menu</title>
+    <meta name="title" content="@ViewData["Title"] - Artisan Dining Experience | Premium Restaurant Menu">
+    <meta name="description" content="Discover Menu Muse's artisan dining experience. Browse our premium restaurant menu with easy search, dietary filters, and detailed item information.">
+    <meta name="keywords" content="restaurant menu, artisan dining, premium food, dietary filters, Menu Muse, fine dining, culinary experience">
+    <meta name="author" content="Menu Muse Restaurant">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="@Context.Request.Scheme://@Context.Request.Host@Context.Request.Path">
+    <meta property="og:title" content="@ViewData["Title"] - Artisan Dining Experience | Premium Restaurant Menu">
+    <meta property="og:description" content="Discover Menu Muse's artisan dining experience. Browse our premium restaurant menu with easy search, dietary filters, and detailed item information.">
+    <meta property="og:site_name" content="Menu Muse">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="@Context.Request.Scheme://@Context.Request.Host@Context.Request.Path">
+    <meta property="twitter:title" content="@ViewData["Title"] - Artisan Dining Experience | Premium Restaurant Menu">
+    <meta property="twitter:description" content="Discover Menu Muse's artisan dining experience. Browse our premium restaurant menu with easy search, dietary filters, and detailed item information.">
+    
+    <!-- Additional Meta Tags -->
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="msapplication-TileColor" content="#2c3e50">
+    <link rel="canonical" href="@Context.Request.Scheme://@Context.Request.Host@Context.Request.Path">
+    
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    @RenderBody()
+    
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

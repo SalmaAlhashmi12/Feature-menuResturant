@@ -1,0 +1,16 @@
+D:\sample\src\RestaurantMenu.Infrastructure\bin\Debug\net10.0\RestaurantMenu.Infrastructure.deps.json
+D:\sample\src\RestaurantMenu.Infrastructure\bin\Debug\net10.0\RestaurantMenu.Infrastructure.dll
+D:\sample\src\RestaurantMenu.Infrastructure\bin\Debug\net10.0\RestaurantMenu.Infrastructure.pdb
+D:\sample\src\RestaurantMenu.Infrastructure\bin\Debug\net10.0\RestaurantMenu.Domain.dll
+D:\sample\src\RestaurantMenu.Infrastructure\bin\Debug\net10.0\RestaurantMenu.Domain.pdb
+D:\sample\src\RestaurantMenu.Infrastructure\obj\Debug\net10.0\RestaurantMenu.Infrastructure.csproj.AssemblyReference.cache
+D:\sample\src\RestaurantMenu.Infrastructure\obj\Debug\net10.0\RestaurantMenu.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\sample\src\RestaurantMenu.Infrastructure\obj\Debug\net10.0\RestaurantMenu.Infrastructure.AssemblyInfoInputs.cache
+D:\sample\src\RestaurantMenu.Infrastructure\obj\Debug\net10.0\RestaurantMenu.Infrastructure.AssemblyInfo.cs
+D:\sample\src\RestaurantMenu.Infrastructure\obj\Debug\net10.0\RestaurantMenu.Infrastructure.csproj.CoreCompileInputs.cache
+D:\sample\src\RestaurantMenu.Infrastructure\obj\Debug\net10.0\RestaurantMenu.Infrastructure.sourcelink.json
+D:\sample\src\RestaurantMenu.Infrastructure\obj\Debug\net10.0\Restaura.B75838E7.Up2Date
+D:\sample\src\RestaurantMenu.Infrastructure\obj\Debug\net10.0\RestaurantMenu.Infrastructure.dll
+D:\sample\src\RestaurantMenu.Infrastructure\obj\Debug\net10.0\refint\RestaurantMenu.Infrastructure.dll
+D:\sample\src\RestaurantMenu.Infrastructure\obj\Debug\net10.0\RestaurantMenu.Infrastructure.pdb
+D:\sample\src\RestaurantMenu.Infrastructure\obj\Debug\net10.0\ref\RestaurantMenu.Infrastructure.dll

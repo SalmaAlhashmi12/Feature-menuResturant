@@ -1,0 +1,12 @@
+D:\sample\src\RestaurantMenu.Domain\bin\Debug\net10.0\RestaurantMenu.Domain.deps.json
+D:\sample\src\RestaurantMenu.Domain\bin\Debug\net10.0\RestaurantMenu.Domain.dll
+D:\sample\src\RestaurantMenu.Domain\bin\Debug\net10.0\RestaurantMenu.Domain.pdb
+D:\sample\src\RestaurantMenu.Domain\obj\Debug\net10.0\RestaurantMenu.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\sample\src\RestaurantMenu.Domain\obj\Debug\net10.0\RestaurantMenu.Domain.AssemblyInfoInputs.cache
+D:\sample\src\RestaurantMenu.Domain\obj\Debug\net10.0\RestaurantMenu.Domain.AssemblyInfo.cs
+D:\sample\src\RestaurantMenu.Domain\obj\Debug\net10.0\RestaurantMenu.Domain.csproj.CoreCompileInputs.cache
+D:\sample\src\RestaurantMenu.Domain\obj\Debug\net10.0\RestaurantMenu.Domain.sourcelink.json
+D:\sample\src\RestaurantMenu.Domain\obj\Debug\net10.0\RestaurantMenu.Domain.dll
+D:\sample\src\RestaurantMenu.Domain\obj\Debug\net10.0\refint\RestaurantMenu.Domain.dll
+D:\sample\src\RestaurantMenu.Domain\obj\Debug\net10.0\RestaurantMenu.Domain.pdb
+D:\sample\src\RestaurantMenu.Domain\obj\Debug\net10.0\ref\RestaurantMenu.Domain.dll
